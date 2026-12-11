@@ -1,0 +1,18 @@
+# Виртуальное окружение
+.venv/
+venv/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+
+# Системные файлы Mac
+.DS_Store
+
+# Данные и скрипты
+*.ipynb
+report_artifacts_*.txt
+collect_report.sh
+
+# Файлы отчёта (если не хотите заливать скомпилированный PDF)
+# *.pdf 

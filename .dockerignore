@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Виртуальные окружения
+.venv/
+venv/
+env/
+
+# Git
+.git/
+.gitignore
+
+# Данные, ноутбуки, скрипты разработки
+data/
+*.ipynb
+*.csv
+*.parquet
+
+# Клиентские скрипты и отчёты (внутри контейнера не нужны)
+client.py
+README.md
+*.md
+*.pdf
+*.docx
+.DS_Store
